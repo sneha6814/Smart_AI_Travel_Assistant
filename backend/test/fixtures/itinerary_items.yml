@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  itinerary: one
+  item_type: MyString
+  item_id: 1
+  day_number: 1
+  time: MyString
+  notes: MyText
+
+two:
+  itinerary: two
+  item_type: MyString
+  item_id: 1
+  day_number: 1
+  time: MyString
+  notes: MyText

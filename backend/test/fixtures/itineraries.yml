@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user_id: 1
+  destination: one
+  start_date: 2025-11-25
+  end_date: 2025-11-25
+  total_budget: 1
+
+two:
+  user_id: 1
+  destination: two
+  start_date: 2025-11-25
+  end_date: 2025-11-25
+  total_budget: 1

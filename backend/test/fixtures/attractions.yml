@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  destination: one
+  name: MyString
+  category: MyString
+  description: MyText
+  ticket_price: 1
+  opening_hours: MyString
+  latitude: 1.5
+  longitude: 1.5
+
+two:
+  destination: two
+  name: MyString
+  category: MyString
+  description: MyText
+  ticket_price: 1
+  opening_hours: MyString
+  latitude: 1.5
+  longitude: 1.5

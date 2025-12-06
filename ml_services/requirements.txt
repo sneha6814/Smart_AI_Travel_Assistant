@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+transformers>=4.0.0
+torch           # prefer installing cudatoolkit-enabled wheel if using GPU
+pandas
+scikit-learn
+sqlalchemy
+psycopg2-binary
+python-dotenv   # optional

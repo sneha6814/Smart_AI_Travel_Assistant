@@ -1,0 +1,21 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: 5
+  username: postgres
+  password: 1221
+  host: localhost
+
+development:
+  <<: *default
+  database: smart_travel_dev
+
+test:
+  <<: *default
+  database: smart_travel_test
+
+production:
+  <<: *default
+  database: smart_travel_prod
+  username: <%= ENV['DB_USERNAME'] %>
+  password: <%= ENV['DB_PASSWORD'] %>
